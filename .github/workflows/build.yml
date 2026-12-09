@@ -38,5 +38,3 @@ jobs:
           name: Alis-AI-APK
           path: bin/*.apk
           
-        uses: act
-          
